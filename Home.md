@@ -61,3 +61,7 @@ $ ./configure --with-rdma --with-fio=/mnt/data/sashakot/fio --enable-debug --pre
 ```
 sudo nvme discover -t rdma -a 1.1.75.1 -s 1023
 ``` 
+
+```
+ sudo fio --name=Job --stats=1 --group_reporting=1 --ioengine=libaio --direct=1 --filename=/dev/nvme0n1
+```
