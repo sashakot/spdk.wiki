@@ -15,4 +15,9 @@ Multiple config tests:
 -	replace CONF_DIR parameter with your directory with configs
 -	run on target: sudo -E ./test_raid.sh
 ```
-
+```
+Target: 
+10.141.71.6 (in-band 11.141.71.100)
+Initiator:
+gen-l-vrt-41071
+```
