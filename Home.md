@@ -72,4 +72,6 @@ sudo nvme discover -t rdma -a 1.1.75.1 -s 1023
 
 ```
 sudo   examples/nvme/perf/perf -q 16 -o 4096 -w randread -t 10 -c 0xFFFF -D /dev/nvme0n1
+sudo examples/nvme/perf/perf -q 128 -o 4096 -w randwrite -t 10 -c 0x300 -D -r 'trtype:PCIe traddr:0000:81:00.0'
+sudo examples/nvme/perf/perf -q 5 -o 4096 -w randwrite -t 10 -c 0x010 -D -r 'trtype:TCP adrfam:IPv4 traddr:1.1.75.1  trsvcid:1023 nqn.2016-06.io.spdk.r-dcs75:rd0'
 ```
