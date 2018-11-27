@@ -69,3 +69,7 @@ sudo nvme discover -t rdma -a 1.1.75.1 -s 1023
 ```
  PCI_WHITELIST="0000:81:00.0" HUGEMEM=512 sudo -E  scripts/setup.sh
 ```
+
+```
+sudo   examples/nvme/perf/perf -q 16 -o 4096 -w randread -t 10 -c 0xFFFF -D /dev/nvme0n1
+```
