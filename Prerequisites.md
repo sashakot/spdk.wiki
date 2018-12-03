@@ -1,0 +1,1 @@
+sudo yum install -y numactl-devel.x86_64
